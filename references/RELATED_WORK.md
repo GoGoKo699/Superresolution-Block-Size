@@ -9,11 +9,11 @@ leave a gap that persists throughout the exposure.
 
 ## The closest timing result
 
-[Quantum Imaging Timing, model and theorem §§1–5](https://github.com/GoGoKo699/Quantum-Imaging-Timing/blob/fffb5235fbabe42d4787b43aeea2f18040dae1d0/science/model-and-theorem.md)
+[Quantum Imaging Timing, model and theorem ``1–5](https://github.com/GoGoKo699/Quantum-Imaging-Timing/blob/fffb5235fbabe42d4787b43aeea2f18040dae1d0/science/model-and-theorem.md)
 treats known arrival gaps, a Gaussian image and Brownian motion shared
 by all photons. With regular arrivals over a fixed duration it gives the
 inverse square root resolution scale. Its
-[pair receiver §1](https://github.com/GoGoKo699/Quantum-Imaging-Timing/blob/fffb5235fbabe42d4787b43aeea2f18040dae1d0/science/receiver.md)
+[pair receiver `1](https://github.com/GoGoKo699/Quantum-Imaging-Timing/blob/fffb5235fbabe42d4787b43aeea2f18040dae1d0/science/receiver.md)
 already gives the exact probability of an antisymmetric outcome. In the
 notation of that paper the present squared separation parameter is
 `q = 2a/n` and each gap variance is `v = 2D/n`. Substitution and expansion
@@ -21,7 +21,7 @@ of the pair probability give a mean of `D/4 + a/2` events over disjoint
 adjacent pairs in the limit. The unknown initial position absorbs a common
 translation of the exposure.
 
-The [collective bound §§2–4](https://github.com/GoGoKo699/Quantum-Imaging-Timing/blob/fffb5235fbabe42d4787b43aeea2f18040dae1d0/science/collective-converse.md)
+The [collective bound ``2–4](https://github.com/GoGoKo699/Quantum-Imaging-Timing/blob/fffb5235fbabe42d4787b43aeea2f18040dae1d0/science/collective-converse.md)
 uses moment matching, Gaussian fidelity and the precision matrix of
 Brownian motion to establish the resolution order. Here the goal is the
 limiting probability of a correct binary decision with equal priors.
@@ -45,7 +45,7 @@ makes the adjacent-pair benchmark optimal among arbitrary pair strategies.
   compare SWAP outcomes at different lags to diagnose source drift.
   [Parniak et al., pp. 3–4](https://arxiv.org/pdf/1803.07096v2)
   use two-photon interference to estimate centroid and separation.
-  [De Almeida, Lewenstein and Skotiniotis, §IV](https://arxiv.org/pdf/2110.00986v5)
+  [De Almeida, Lewenstein and Skotiniotis, `IV](https://arxiv.org/pdf/2110.00986v5)
   use permutation symmetry and Schur sampling on identical copies.
   Here two contrasts in the same group can have quite different drift
   backgrounds. Recording only the total number of excitations erases
@@ -55,7 +55,7 @@ makes the adjacent-pair benchmark optimal among arbitrary pair strategies.
   and time during an alignment cycle. We average the full ordered product
   of spatial states over a single path. This keeps the correlations
   between early and late records.
-- [Sirotin et al., §§III and IV.1](https://arxiv.org/html/2611.05868v1)
+- [Sirotin et al., ``III and IV.1](https://arxiv.org/html/2611.05868v1)
   compare consecutive photons to suppress atmospheric phase fluctuations
   and study separation Fisher information. Their Fourier observables
   describe the image across spatial modes. Our frequency labels index
@@ -99,5 +99,9 @@ The performance guarantees depend on those assumptions.
   time labels without learning which hypothesis holds.
 
 For a review of optical testing, spatial mode sorting and unknown centroids,
-see [Lvovsky et al., HTML §§2.1.2, 2.2.2, 2.3 and 3.4.1](https://arxiv.org/html/2605.10767v2).
+see [Lvovsky et al., HTML ``2.1.2, 2.2.2, 2.3 and 3.4.1](https://arxiv.org/html/2605.10767v2).
 The [bibliography](references.bib) records the sources used in this comparison.
+
+## Adaptive pairs with a speed bound
+
+The [new comparison](../science/lipschitz.md) uses the [optical experiment](https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/234e5437b490475219d52c9fdaa6035f93dfc41e/science/model.md) and [pair response](https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/234e5437b490475219d52c9fdaa6035f93dfc41e/science/receivers.md#pair-interference) of Moving-Source Superresolution. Its [pair benchmark and path prior](https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/9d61a46619794cfe507d77311c5bc59eb4010859/science/pair-budget.md) connect a hard cap on pair admissions to the common-path test. The original processor theorem allows coherent memory across admissions and controls a different error criterion. The present reduction uses fresh apparatus between groups.

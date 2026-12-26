@@ -3,6 +3,8 @@
 Start at README.md for the physical question and the two numerical examples.
 Use science/README.md for the argument in proof order.
 
+- [Sharp pair budget](science/lipschitz.md) covers worst common Lipschitz motion, random times and classical feedback. This score is separate from the Brownian group theorem.
+
 - What is measured, and what may pass between measurements? science/model.md
 - How can a group reject motion without locating the object? science/receiver.md
 - Which exact statistic attains the limiting joint success? science/limit.md

@@ -93,5 +93,26 @@ both endpoint contributions. The precision eigenvalues satisfy the
 predicted upper bound in these examples, with absolute tolerance
 `1e-11`.
 
+## Can a pilot choose distant partners?
+
+The [bounded-speed example](../science/lipschitz.md) uses a common path
+with random signs at fixed knots. [The routing check](check_routing.py)
+fixes eight times and enumerates all 16 paths and 64 measurement records
+under each hypothesis. A position reading chooses a nearby or distant
+partner for a SWAP test. Its result and a second position reading choose
+the next pair. Both leftover photons receive individual measurements.
+
+| Signal | Total variation between persistent and redrawn paths | Sum of expected final marginal divergences | Visit bound |
+| --- | ---: | ---: | ---: |
+| One point | 0.1216354 | 3.005093 | 4.412451 |
+| Two points | 0.0840100 | 1.981369 | 2.813241 |
+
+The script checks the relative entropy chain rule and the posterior
+bounds to absolute tolerance `1e-11`. Each group contributes the divergence
+of the posterior on the knots it touches from their original fair law.
+On each record the bound multiplies the full posterior divergence by the
+largest visit count for a knot. Omitting that factor would give just
+0.877071 and 0.561762 nats on average, too small in both cases.
+
 These finite tests leave the uniform bound over adaptive choices and
 the passage to the full limiting experiment to the proofs.
