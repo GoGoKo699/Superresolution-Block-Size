@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: 'eab9df568f261d91627ef57242f35b3cb159fdea'
+      CAPTURE_REVISION: 'ff34c87e0e2d825af1664b450fd10183fd69993f'
       PROOF_PAGE: 'science/lipschitz.md'
     steps:
       - name: Check out validation helper source
