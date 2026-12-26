@@ -1,6 +1,6 @@
 # How many photons should a telescope measure together?
 
-The first ten milestones assemble the experiment from one optical wave packet, a moving center and a decision rule. The next twenty follow the receiver from a single pair to a bound on every adaptive grouping strategy. This second phase needs more space because it must explain both how the receiver works and why a different choice of photons cannot recover the missing information.
+The first ten milestones assemble the experiment from one optical wave packet, a moving center and a decision rule. The next twenty follow a receiver from one pair to a bound on adaptive grouping. The final milestone changes the motion law and asks what a fixed pair budget can buy.
 
 Section numbers for the [review by Lvovsky and colleagues](https://arxiv.org/html/2605.10767v2) follow its HTML edition. The [bridge](BRIDGE.md) connects the review to this experiment. The project proofs supply the results about groups and feedback.
 
@@ -170,20 +170,20 @@ Combine M19 and M26. Give each frequency event an independent time label and all
 
 [Missing band and strict inequality](../science/groups.md#a-band-that-every-bounded-cap-misses) · [Two-band example](../science/groups.md#a-numerical-witness-without-integrating-the-full-law)
 
-### M28 · Why might silence make a pair preferable to a triple?
+### M28 · Can switching to pairs on silence beat every fixed partition?
 
-Use M08 and M26 at diffusion and signal both equal to 1.1. Sort records by their likelihood multipliers. Only silence or a lone weak triple mark can favor one point. Follow those paths separately to see why starting with triples and switching to pairs on silence can help.
+Use M08 and M26 at diffusion and signal both equal to 1.1. Only silence or a lone weak triple mark can favor one point. Optimize the time spent on pairs along the silent path and explain why a weak mark changes the best allocation. Compare the certified errors to separate the value of feedback from the benefit of mixing sizes.
 
-[Rates and decisions](../science/feedback.md#rates-and-likelihoods) · [Feedback optimum](../science/feedback.md#exact-feedback-optimum)
+[Rates and decisions](../science/feedback.md#rates-and-likelihoods) · [Feedback optimum](../science/feedback.md#exact-feedback-optimum) · [Fixed partitions](../science/feedback.md#fixed-partitions) · [Certified bounds](../science/feedback.md#reproducible-bounds) · [Mixing sizes](../science/feedback.md#a-simpler-reason-to-mix-group-sizes)
 
-### M29 · Does this rule beat every fixed partition?
+### M29 · When does a telescope attain the full decision limit?
 
-Use M28 to optimize the time spent on pairs along the silent path. Check why two stages attain the bound and why a partition chosen in advance cannot change its allocation after a weak mark. Compare the certified errors and separate the value of feedback from the benefit of simply mixing sizes.
-
-[Fixed partitions](../science/feedback.md#fixed-partitions) · [Certified bounds](../science/feedback.md#reproducible-bounds) · [Mixing sizes](../science/feedback.md#a-simpler-reason-to-mix-group-sizes)
-
-### M30 · When does a telescope attain the full decision limit?
-
-Integrate M09–M10, M15, M18–M19 and M26–M29. Explain how pairs can attain the resolution scale, how feedback can help at cap three, and why every bounded subsequence loses accuracy. Show why any cap tending to infinity suffices by allowing each fixed receiver eventually. State what remains open for a receiver with persistent quantum memory.
+Integrate M09–M10, M15, M18–M19 and M26–M28. Explain how pairs can attain the resolution scale, how feedback can help at cap three, and why every bounded subsequence loses accuracy. Show why any cap tending to infinity suffices by allowing each fixed receiver eventually. State what remains open for a receiver with persistent quantum memory.
 
 [Full theorem](../science/model.md#group-size-theorem) · [Order of limits](../science/limit.md#passing-to-the-limit-in-the-frequency-labels) · [Scope of the comparison](../references/RELATED_WORK.md#other-resource-questions)
+
+### M30 · Can singles guide better pairs under bounded speed?
+
+Combine M06–M08, M11, M17, M22–M23 and M26. Replace the Brownian path and regular clock by one worst common Lipschitz path fixed before independent uniform arrivals. At separation $`4\sigma/\sqrt N`$ and a cap of $`\lfloor N/4\rfloor`$ pairs per history, derive the adjacent-pair success $`1-e^{-1/4}/2`$. Bound visits to each interpolation knot and identify which Poisson count could survive for a pair. Explain why skipping one rank can still attain the limit while requiring every time gap to exceed a fixed positive multiple of $`1/\sqrt N`$ causes a strict loss.
+
+[Worked comparison](BRIDGE.md#what-if-only-half-the-photons-can-enter-pairs) · [Adaptive bound](../science/lipschitz.md)

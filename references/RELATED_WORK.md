@@ -101,3 +101,7 @@ The performance guarantees depend on those assumptions.
 For a review of optical testing, spatial mode sorting and unknown centroids,
 see [Lvovsky et al., HTML §§2.1.2, 2.2.2, 2.3 and 3.4.1](https://arxiv.org/html/2605.10767v2).
 The [bibliography](references.bib) records the sources used in this comparison.
+
+## Adaptive pairs with a speed bound
+
+The [new comparison](../science/lipschitz.md) uses the [optical experiment](https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/234e5437b490475219d52c9fdaa6035f93dfc41e/science/model.md) and [pair response](https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/234e5437b490475219d52c9fdaa6035f93dfc41e/science/receivers.md#pair-interference) of Moving-Source Superresolution. Its [pair benchmark and path prior](https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/9d61a46619794cfe507d77311c5bc59eb4010859/science/pair-budget.md) connect a hard cap on pair admissions to the common-path test. The original processor theorem allows coherent memory across admissions and controls a different error criterion. The present reduction uses fresh apparatus between groups.

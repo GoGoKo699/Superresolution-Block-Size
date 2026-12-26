@@ -21,6 +21,12 @@ The [exact collective limit](science/limit.md) is a test on frequency-labeled Po
 
 **Feedback can help.** In a [second example](science/feedback.md) with a cap of three, start with triples for 73.63% of the exposure. Switch to pairs if no contrast was detected. Otherwise continue with triples. The optimal version of this rule lowers the limiting error from 33.6205% for the best fixed partition to 33.5845%.
 
+## What if only half the photons may enter pairs?
+
+With a **speed bound** and random arrival times, the answer changes. At separation $`4\sigma/\sqrt N`$, the best worst-case success tends to **61.0600%** when at most half the photons may interfere in pairs. Even choosing distant partners after studying the remaining singles cannot improve this limit.
+
+[Moving-Source Superresolution](https://github.com/GoGoKo699/Moving-Source-Superresolution) gives the adjacent-pair receiver and constructs a common distribution of bounded-speed paths. Our [adaptive converse](science/lipschitz.md) shows that each pair supplies at most one useful count channel. This comparison uses a different motion model and pair budget from the Brownian example above.
+
 ## Scope and reading routes
 
 The [model and theorem](science/model.md) assume a known positive Brownian diffusion strength, an unknown initial center and ideal access to distinct photon registers. The alternative is an equally bright incoherent pair with specified separation on the inverse square root scale. A persistent quantum memory would change the measurement model. No passive implementation of the general joint measurement is assumed.

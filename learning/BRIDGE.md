@@ -15,7 +15,9 @@ Use $`\sigma`$ for the intensity standard deviation. In this project a physical 
 
 Now let the whole image move. A single source can also leak into higher orders. An unknown constant offset and a new random change between times are two different problems. A pair undoes the first exactly.
 
-## Work out a pair
+## Work out a Brownian pair
+
+Take $`n`$ evenly spaced arrivals during a unit exposure. In amplitude units the unknown initial center moves by independent Gaussian increments of variance $`D/n`$. The emitter contributes an independent fair sign times $`\sqrt{u/n}`$ at each arrival, with $`u=0`$ for one source and $`u=a`$ for two. Average over the shared Brownian path and use the worst common initial center at equal priors.
 
 Take the difference of the two spatial coordinates divided by $`\sqrt2`$, while the packets are still coherent. The other coordinate is their normalized sum. Retain only the difference. Its amplitude is
 
@@ -47,5 +49,15 @@ The total count is identical. The pattern determines whether drift is a plausibl
 ## From the example to a theorem
 
 These calculations explain an attainable measurement. To show that no clever choice of pairs does better, the project needs facts beyond the review. [Revealing sparse positions](../science/limit.md) splits a long random path into independent bridges. [Bounding the information in repeated visits](../science/redraw.md) permits a fresh-marginal comparison even when the next photons depend on the last measurement. [Comparing frequency bands](../science/groups.md) finally shows that every fixed cap misses evidence. The role of temporal correlations in these steps is specific to the [model](../science/model.md).
+
+## What if only half the photons can enter pairs?
+
+Keep the Gaussian optics and equal priors. Now take $`N`$ independent uniform times on $`[0,1]`$, announced in full. A common deterministic centroid path with fixed Lipschitz bound $`L\gt0`$ is chosen before the times. Take the worst path after averaging the two success probabilities. The full separation is $`4\sigma/\sqrt N`$. Between measurements only a classical record survives.
+
+For the first and second arrivals in a sorted list, the mean squared time gap is $`2/[(N+1)(N+2)]`$, and the same holds for each successive gap. The motion contribution to the probability of an odd relative order is therefore of order $`N^{-2}`$ per adjacent pair. The independent source signs add $`1/N`$ to leading order under the alternative. Use all $`P=\lfloor N/4\rfloor`$ disjoint pairs allowed on each history. The limiting count means are zero and one quarter. A click selects two sources. The limiting success is $`1-e^{-1/4}/2`$.
+
+The [adaptive bound](../science/lipschitz.md) explains why the singles cannot improve this score. Give the centroid independent signs at interpolation knots and bound how often any knot appears in a selected group. The proof then compares the transcript with one that draws fresh signs for each group. For any pair, one spatial direction carries enough uncertain motion to obscure the small signal there. Only the other direction can supply a useful count. A single has no second direction. The resulting optimal success for any pair cap $`P`$ is $`1-e^{-P/N}/2+o(1)`$.
+
+Try pairing just the first and third arrival of each successive four. Their time gaps still shrink fast enough to attain the limit. Requiring every gap to be at least $`c/\sqrt N`$ for fixed $`c\gt0`$ forces positive background even in the cleaner direction and gives a strict loss.
 
 [Milestone map](MILESTONES.md) · [Learning guide](README.md)

@@ -10,6 +10,7 @@ A resolution exponent tells us how far apart two sources have to be for the test
 4. [What the record reveals](redraw.md) bounds the advantage of learning the intervening motion from past outcomes. The proof temporarily uses a finite random walk and counts how often an adaptive receiver can revisit a piece of the path.
 5. [Arbitrary groupings](groups.md) treats widely separated photons and shows why the common mode contributes vanishing information. A finite cap leaves a whole frequency interval outside the experiment that can simulate its observations. The omitted interval can still reverse the decision.
 6. [Feedback at cap three](feedback.md) solves a concrete control problem. The option to change the size of the next group has measurable value even when the sizes differ by only one photon.
+7. [A speed bound and a pair budget](lipschitz.md) takes the adaptive argument into a separate experiment with random times. A single distribution on Lipschitz paths hides one spatial coordinate in every group.
 
 ## What the limit means
 
