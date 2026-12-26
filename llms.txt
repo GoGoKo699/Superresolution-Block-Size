@@ -1,0 +1,16 @@
+# Superresolution Block Size
+
+Start at README.md for the physical question and the two numerical examples.
+Use science/README.md for the argument in proof order.
+
+- What is measured, and what may pass between measurements? science/model.md
+- How can a group reject motion without locating the object? science/receiver.md
+- Which exact statistic attains the limiting joint success? science/limit.md
+- Why can the choice of nonadjacent photons depend on earlier outcomes? science/redraw.md
+- What proves that every fixed cap loses? science/groups.md
+- When should the receiver switch from triples to pairs? science/feedback.md
+- Where do the pair scaling and standard ingredients come from? references/RELATED_WORK.md and references/references.bib
+- Study route: learning/README.md, learning/MILESTONES.md and learning/BRIDGE.md
+- Reproduce the numbers: verification/README.md and verification/check.py. The rational root brackets are in science/feedback.md.
+
+Separate the fixed positive diffusion model from static imaging, fixed partitions from fixed size caps, scaling from limiting success, and group size from persistent quantum memory. The four-photon score and two-band rule are achievable examples. The cap-three feedback example uses different local parameters.
