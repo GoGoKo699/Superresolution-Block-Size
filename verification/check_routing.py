@@ -1,6 +1,7 @@
 """Enumerate a feedback experiment and check its information bounds."""
 
 from collections import Counter
+from fractions import Fraction
 from itertools import product
 from math import erf, expm1, fsum, log, sqrt
 
@@ -49,6 +50,32 @@ def information(p, subset):
     for weight, signs in zip(p, KNOTS):
         mass[tuple(signs[j] for j in subset)] += weight
     return fsum(v * log(v * 2**len(subset)) for v in mass.values() if v)
+
+
+def check_long_gaps():
+    """Test the smaller eigenvalue bound using exact principal minors."""
+    def row(t):
+        j = int(t)
+        return {j: 1 - (t - j), j + 1: t - j}
+
+    def dot(x, y):
+        return sum(v * y.get(j, 0) for j, v in x.items())
+
+    cases = 0
+    for i in range(51):
+        for j in range(i, 51):
+            t, s = Fraction(i, 10), Fraction(j, 10)
+            x, y = row(t), row(s)
+            a, b, c = dot(x, x), dot(x, y), dot(y, y)
+            low = min(Fraction(1), (s - t)**2) / 16
+            require(a >= Fraction(1, 2) and c >= Fraction(1, 2), "Knot variance")
+            require((a - low) * (c - low) >= b**2, "Gram lower bound")
+            if i == j:
+                require(a * c == b**2, "A shared time must allow a dark mode")
+            if s - t >= 2:
+                require(b == 0, "Far supports must be disjoint")
+            cases += 1
+    print(f"Long-gap Gram bound checked on {cases} time pairs.")
 
 
 def check(u):
@@ -109,5 +136,6 @@ def check(u):
 
 
 if __name__ == "__main__":
+    check_long_gaps()
     for signal in (0, 1):
         check(signal)

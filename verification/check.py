@@ -5,7 +5,7 @@ from math import exp, log, pi, sqrt
 
 import numpy as np
 
-from check_routing import check as check_routing
+from check_routing import check as check_routing, check_long_gaps
 
 
 def close(actual, expected, atol=1e-11):
@@ -188,5 +188,6 @@ if __name__ == "__main__":
     check_decisions()
     check_feedback()
     check_omitted_band()
+    check_long_gaps()
     for signal in (0, 1):
         check_routing(signal)

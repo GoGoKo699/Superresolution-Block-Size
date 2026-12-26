@@ -114,5 +114,10 @@ On each record the bound multiplies the full posterior divergence by the
 largest visit count for a knot. Omitting that factor would give just
 0.877071 and 0.561762 nats on average, too small in both cases.
 
+The timing check uses 51 sites spaced by one tenth of a knot interval.
+For all 1,326 unordered pairs including ties, exact rational arithmetic checks
+the principal minors after subtracting the claimed eigenvalue bound from
+the diagonal. Coincident times must leave a zero eigenvalue.
+
 These finite tests leave the uniform bound over adaptive choices and
 the passage to the full limiting experiment to the proofs.
